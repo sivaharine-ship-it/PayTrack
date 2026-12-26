@@ -1,0 +1,13 @@
+
+transaction_id,date,amount,category,payment_mode,time,day_of_week,month,is_weekend,amount_log
+T001,2026-12-01,250,Food,UPI,09:30,Tuesday,12,False,5.525
+T002,2026-12-02,500,Shopping,Debit Card,14:20,Wednesday,12,False,6.217
+T003,2026-12-03,120,Transport,Cash,08:45,Thursday,12,False,4.796
+T004,2026-12-04,1500,Bills,UPI,19:10,Friday,12,False,7.314
+T005,2026-12-05,300,Entertainment,Credit Card,20:30,Saturday,12,True,5.707
+T006,2026-12-06,200,Food,UPI,12:15,Sunday,12,True,5.303
+T007,2026-12-07,3000,Shopping,UPI,16:40,Monday,12,False,8.007
+T008,2026-12-08,150,Transport,Cash,09:00,Tuesday,12,False,5.017
+T009,2026-12-09,800,Bills,Net Banking,18:25,Wednesday,12,False,6.686
+T010,2026-12-10,450,Food,UPI,13:30,Thursday,12,False,6.111
+T011,2026-12-25,900,Bills,Cash,20:50,Friday,12,False,6.803
